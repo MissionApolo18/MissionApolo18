@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Pequeña Libreria</title>
+        <link rel="stylesheet" href="public/CSS/biblioteca.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    </head>
+
+<body>
+    <header>
+        <img src="/images/logo.jpeg" alt="Logo">
+        <nav class="navbar">
+            <a id="userDropdown" class="toggle-button">Usuario</a>
+            <ul id="userMenu" class="menu hidden">
+                <li><a href="/login">Iniciar sesión</a></li>
+                <li><a href="/registro">Registrarse</a></li>
+            </ul>
+            <div id="carrito-contenido" class="oculto">
+                <div id="carrito-items"></div>
+                <span id="contador-libros">0</span>
+            </div>
+            <img id="carrito" src="/images/cart.png" alt="Libros">
+        </nav>
+
+        <!-- Sección para seleccionar plataforma -->
+        <div class="selection-container">
+            <label for="platform">Seleccionar Categoria:</label>
+            <select id="plataforma" name="platform" onchange="cambiarPlataforma()">
+                <option value="0">Seleccione una categoría</option>
+                <option value="1">Algebra</option>
+                <option value="2">Lógica de Programación</option>
+                <option value="3">Bases de Datos</option>
+                <option value="4">Criptografía</option>
+                <option value="5">Lenguajes de programación</option>
+            </select>
+        </div>
+
+        <!-- Sección dinámica para mostrar juegos de la plataforma seleccionada -->
+        <div class="platform-content">
+            <h2>Libros disponibles en <span id="nombre-plataforma">Plataforma</span></h2>
+            <div class="card-container">
+                <div class="card">
+                    <img src="ruta-imagen" alt="Nombre del libro">
+                    <h3>Nombre del libro</h3>
+                    <h4>Autor</h4>
+                    <p>Categorías</p>
+                    <!--<input type="number" placeholder="Cantidad" min="1" max="10"> -->
+                    <button onclick="window.agregarLibroLista(1, 'Nombre del juego', 'ruta-imagen')">Agregar a la lista</button>
+                    <p></p>
+                    <button onclick="window.obtenerDetallesLibro(1, 'Nombre del juego', 'ruta-imagen')">Ver más</button>
+                </div>
+
+            </div>
+            <p id="sin-juegos" style="display:none;">No hay juegos disponibles</p>
+        </div>
+    </header>
+
+    <footer>
+        <p>&copy; 2025 Página con fines educativos</p>
+    </footer>
+
+    <!--<script src="/Js/script.js"></script> -->
+
+</body>
+
+</html>
