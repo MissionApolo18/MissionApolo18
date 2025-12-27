@@ -357,7 +357,7 @@ section h2 {
 }
 
 /*Projects*/
-#projects, #Pics {
+#projects, #Pics{
     padding: 4rem 2rem;
     text-align: center;
     background-color: rgba(255, 255, 255, 0.05);
@@ -457,6 +457,43 @@ section h2 {
 
 .next-btn {
     right: 10px;
+}
+
+/* Library Proyect*/
+#littlelibrary {
+    padding: 4rem 2rem;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    margin: 2rem auto;
+    width: 90%
+}
+#littlelibrary h2 {
+    font-size: 2.5rem;
+    color: #fbe9e8;
+    margin-bottom: 2rem;
+}
+
+#littlelibrary p {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #fbe9e8;
+}
+
+#littlelibrary a {
+    background-color: #8c2f48;
+    color: #fff;
+    padding: 0.8rem 2rem;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.4);
+}
+
+#littlelibrary a:hover {
+    background-color: #f48c06;
+    color: #2c061f;
 }
 
 /* Footer */
