@@ -1,66 +1,98 @@
-<h1 align="center"> 🌸Welcome to my GitHub Profile!🌸 </h1>
+<h1 align="center">🌹 Hi, I'm Atenea 🌹</h1>
+<h3 align="center">Data Analyst | Business Intelligence | UX-aware Data Design</h3>
 
-<h2 style="color: #991e34;"> 😺Who am I?😺</h2>
-<p>I am currently a <strong>Computer Engineering student</strong>. In my free time, I enjoy <strong>bodybuilding</strong> or <strong>cosplaying</strong>.</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Data%20Analysis-490c19?style=flat-square" />
+  <img src="https://img.shields.io/badge/Business%20Intelligence-991e34?style=flat-square" />
+  <img src="https://img.shields.io/badge/UX%20%2F%20UI%20for%20Data-red?style=flat-square" />
+</p>
 
-<p>I am passionate about:</p>
+## 🧠 About Me
 
-![Big Data](https://img.shields.io/badge/Big_Data-In_progress-991e34?style=for-the-badge&logo=apache-spark)
+Data Analyst / Business Intelligence with hands-on experience in data analysis, dashboard development and data modeling for operational and business environments.
 
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-In_progress-490c19?style=for-the-badge&logo=hackthebox)
+Strong analytical foundation combined with a growing focus on **user-centered data visualization**, **information hierarchy** and **UX-aware dashboard design**.  
+I aim to build data products that are not only correct, but **clear, usable and decision-oriented**.
 
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-In_progress-991e34?style=for-the-badge&logo=tensorflow)
+## 🎯 Areas of Focus
 
-![IA](https://img.shields.io/badge/IA-Passion-490c19?style=for-the-badge&logo=openai)
+<p>
+  <img src="https://img.shields.io/badge/Data%20Analysis-991e34?style=flat-square" />
+  <img src="https://img.shields.io/badge/Business%20Intelligence-490c19?style=flat-square" />
+  <img src="https://img.shields.io/badge/KPIs%20%26%20Metrics-AC5840?style=flat-square" />
+  <img src="https://img.shields.io/badge/EDA-red?style=flat-square" />
+  <img src="https://img.shields.io/badge/Big%20Data%20Basics-991e34?style=flat-square" />
+  <img src="https://img.shields.io/badge/UX%20for%20Data-490c19?style=flat-square" />
+</p>
 
-![Networking](https://img.shields.io/badge/Networking-Hobbie-991e34?style=for-the-badge&logo=cisco)
+## 🛠️ Technical Stack
 
-![WebDev](https://img.shields.io/badge/Web_Development-Hobbie-490c19?style=for-the-badge&logo=google)
-
-<h2 style="color: #991e34;">💬My Languages & Tools 💬</h2>
+### 💻 Programming & Querying
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,python,js,mysql,html&perline=5" alt="Lenguajes y tecnologías"/>
+    <img src="https://skillicons.dev/icons?i=python,mysql,r,java&perline=5" alt="Lenguajes y tecnologías"/>
   </a>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=pug,css,cpp,c,nodejs&perline=5" alt="Lenguajes y tecnologías"/>
-  </a>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" alt="Apache Spark" width="48" height="48" style="margin-left: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" alt="Jupyter Notebook" width="48" height="48" style="margin-left: 10px;"/>
 </p>
 
-<h2 style="color: #991e34;">📜 My skills 📜</h2>
+### 📊 Data & Analytics
+<p align="center">
+  <img src="https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white&style=flat-square" />
+  <img src="https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white&style=flat-square" />
+  <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?logo=apachespark&logoColor=white&style=flat-square" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black&style=flat-square" />
+  <img src="https://img.shields.io/badge/Excel-217346?logo=microsoft-excel&logoColor=white&style=flat-square" />
+</p>
+
+### 🧩 Data Concepts
+- Data cleaning & transformation  
+- KPI definition and monitoring  
+- Data modeling  
+- Query optimization  
+- Machine Learning fundamentals *(unsupervised)*  
+
+### 🎨 UX & Design (Applied to Data)
+- Information hierarchy  
+- Data visualization principles  
+- User-oriented dashboard design  
+- Decision-focused storytelling  
+
+
+## 📌 Selected Projects
+
+### 🔍 Data Mining Project
+Unsupervised machine learning project focused on data exploration through clustering and dimensionality reduction.
+
+**Focus:** data preparation, model evaluation and analytical interpretation  
+**Tools:** Python, Pandas, Scikit-learn, Jupyter
+
+### ⚙️ Big Data Analysis
+Large-scale data analysis project emphasizing data structure, performance and analytical workflows over macro datasets.
+
+**Tools:** Apache Spark, Python
+
+### 📚 Digital Library System
+Structured information management system designed with clarity, usability and solid data modeling principles.
+
+**Focus:** data modeling, information architecture, user-oriented design
+
+### 🏬 Retail Data System
+Business-oriented data system simulating a retail environment, integrating operational logic with structured data analysis.
+
+**Focus:** business data, operations, analytical reasoning
+
+## 🚧 Currently Working With
+
+- 📊 Power BI dashboards for supply planning and logistics *(confidential enterprise environment)*  
+- 📐 KPI definition for operational and financial monitoring  
+- 🔄 Data consistency and traceability across business processes  
+
+## 🔗 Professional Links
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Algorithmic_Thinking-991e34?style=for-the-badge&logo=graphviz&logoColor=white" alt="Algorithmic Thinking Badge"/>
-  <img src="https://img.shields.io/badge/Analytical_Thinking-490c19?style=for-the-badge&logo=bar-chart&logoColor=white" alt="Analytical Thinking Badge"/>
-  <img src="https://img.shields.io/badge/Critical_Thinking-AC5840?style=for-the-badge&logo=critical-role&logoColor=white" alt="Critical Thinking Badge"/>
-  <img src="https://img.shields.io/badge/Problem_Solving-red?style=for-the-badge&logo=python&logoColor=white" alt="Problem Solving Badge"/>
-  <img src="https://img.shields.io/badge/Machine_Learning_Algorithms-991e34?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Machine Learning Algorithms Badge"/>
-  <img src="https://img.shields.io/badge/Programming_Principles-490c19?style=for-the-badge&logo=javascript&logoColor=white" alt="Programming Principles Badge"/>
-  <img src="https://img.shields.io/badge/Python_Programming-AC5840?style=for-the-badge&logo=python&logoColor=white" alt="Python Programming Badge"/>
-  <img src="https://img.shields.io/badge/Data_Analysis-AC5840?style=for-the-badge&logo=pandas&logoColor=white" alt="Data Analysis Badge"/>
-  <img src="https://img.shields.io/badge/Cybersecurity-991e34?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Cybersecurity Badge"/>
-  <img src="https://img.shields.io/badge/Privacy_&_Data_Confidentiality-490c19?style=for-the-badge&logo=lock&logoColor=black" alt="Privacy & Data Confidentiality Badge"/>
+  <a href="https://www.linkedin.com/in/missionapolo18">
+    <img src="https://img.shields.io/badge/LinkedIn-Click%20Here-0077B5?logo=linkedin&logoColor=white&style=flat-square" />
+  </a>
+  <a href="https://missionapolo18site.netlify.app">
+    <img src="https://img.shields.io/badge/Portfolio-Click%20Here-490c19?style=flat-square" />
+  </a>
 </p>
-
-
-<h2 style="color: #991e34;">📊 GitHub Stats 📊</h2>
-
-![Github Stats](https://github-readme-stats.vercel.app/api?username=MissionApolo18&show_icons=true&theme=radical)
-
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MissionApolo18&langs_count=20&layout=compact&theme=radical)
-
-<h2 style="color: #991e34;">🏆 GitHub Achievements 🏆</h2>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=MissionApolo18&theme=radical" alt="GitHub Trophies">
-</p>
-
-<h2 style="color: #991e34;">🔗Connect with me🔗</h2>
-You can find me on:
-
-<ul>
-   - <a href="www.linkedin.com/in/missionapolo18">🟦 LinkedIn 🟦</a><br>
-   - <a href="https://missionapolo18site.netlify.app/">📜 My blog 📜</a><br>
-   - <a href="https://www.tinkercad.com/users/dQbOdcQa6it-angela-atenea-larios-gutierrez">🧮 Tinkercad 🧮</a>
-</ul>
