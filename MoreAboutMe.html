@@ -1,12 +1,148 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>More About Me</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#21191d">
+  <meta name="description" content="Un pequeño archivo personal de Mission Apolo: ideas, obsesiones, arte y cosas que me hacen ser.">
+  <title>More About Me | Mission Apolo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Mono:wght@400;500&family=Homemade+Apple&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="public/CSS/moreaboutme.css">
 </head>
 <body>
-    <header>Coming Soon</header>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="Mission Apolo, inicio">
+        <span class="brand-star" aria-hidden="true">✳</span>
+        <span>MISSION APOLO<sup>®</sup></span>
+      </a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="index.html">Home</a>
+        <a href="index.html#trabajo">Portfolio</a>
+        <a class="active" href="moreaboutme.html">More about me</a>
+        <a href="index.html#contacto">Contact</a>
+      </nav>
+      <span class="topbar-star" aria-hidden="true">✳</span>
+    </header>
 
+    <main>
+      <section class="cover" aria-labelledby="cover-title">
+        <div class="cover-paper paper paper-hero">
+          <span class="paper-kicker">A PERSONAL COLLECTION · VOL. 01</span>
+          <h1 id="cover-title">A little bit<br>of everything<span>.</span></h1>
+          <p>Una colección de ideas,<br>obsesiones y cosas que<br>me hacen ser.</p>
+          <span class="hand-note cover-note">made of<br>many things ♡</span>
+        </div>
+        <div class="cover-art" aria-label="Ilustración decorativa">
+          <!-- Sustituye esta imagen por una ilustración o fotografía propia. -->
+          <img src="public/img/moreaboutme/cover-art.jpg" alt="Ilustración personal para la portada" onerror="this.style.display='none'">
+          <span class="cover-art-fallback" aria-hidden="true">✧</span>
+        </div>
+        <div class="cover-sticker rose-sticker" aria-hidden="true">✿</div>
+        <div class="cover-sticker crown-sticker" aria-hidden="true">♛</div>
+        <div class="cover-sticker butterfly-sticker" aria-hidden="true">𓆩♡𓆪</div>
+        <aside class="archive-label">
+          <span>MISSION APOLO</span>
+          <small>PERSONAL ARCHIVE</small>
+          <span class="barcode" aria-hidden="true">▥▥▥▥▥▥▥</span>
+          <span class="label-star" aria-hidden="true">☆</span>
+        </aside>
+        <span class="cover-caption">NOT EVERYTHING NEEDS A CATEGORY.</span>
+      </section>
+
+      <section class="intro-grid" aria-label="Sobre mí e intereses">
+        <article class="paper paper-about torn-paper">
+          <p class="section-index">01. ABOUT ME</p>
+          <h2>The person<br>behind the pixels.</h2>
+          <p class="body-copy">Soy Apolo: una persona creativa con un eterno interés por aprender, crear y descubrir.</p>
+          <p class="body-copy">Me apasionan la tecnología, el diseño, el arte y todo lo que tenga una buena historia detrás.</p>
+          <a class="ink-link" href="index.html">Conoce mi lado profesional <span>→</span></a>
+          <span class="margin-star" aria-hidden="true">✳</span>
+        </article>
+
+        <figure class="photo-stack">
+          <span class="tape tape-top" aria-hidden="true"></span>
+          <div class="photo-frame">
+            <!-- Coloca aquí tu fotografía: public/img/moreaboutme/portrait.jpg -->
+            <img src="public/img/moreaboutme/BlackLadyCos.jpeg" alt="Fotografía personal de Apolo" onerror="this.parentElement.classList.add('image-placeholder')">
+            <span class="placeholder-copy">YOUR<br>PHOTO<br>HERE</span>
+          </div>
+          <figcaption>un pequeño retrato del caos ✧</figcaption>
+          <span class="photo-heart" aria-hidden="true">♡</span>
+        </figure>
+
+        <article class="paper paper-interests torn-paper">
+          <p class="section-index">02. MY INTERESTS</p>
+          <h2>Currently into...</h2>
+          <ul class="interest-list">
+            <li>Anime & manga</li>
+            <li>Videojuegos</li>
+            <li>Música (¡y conciertos!)</li>
+            <li>Cosplay</li>
+            <li>Ilustración y diseño</li>
+            <li>Ciencia ficción</li>
+            <li>Tecnología y datos ♡</li>
+          </ul>
+          <span class="hand-note interest-note">Dream.<br>Plan.<br>Create.</span>
+          <span class="butterfly-doodle" aria-hidden="true">✧</span>
+        </article>
+      </section>
+
+      <section class="creative-grid" aria-label="Creaciones y archivo personal">
+        <article class="paper paper-creative torn-paper">
+          <p class="section-index">03. CREATIVE CORNER</p>
+          <h2>Things I make.</h2>
+          <p class="body-copy">Ilustración, OCs, cosplay, ideas locas y cualquier proyecto que se me ocurra en el momento.</p>
+          <a class="outline-link" href="https://www.instagram.com/mission_apolo18/" target="_blank" rel="noopener noreferrer">Ver mi arte <span>→</span></a>
+          <span class="hand-note creative-note">work in<br>progress...</span>
+        </article>
+        <figure class="artwork-frame">
+          <!-- Sustituye por una ilustración tuya. -->
+          <img src="public/img/moreaboutme/Togasintexto.png" alt="Ilustración del archivo creativo" onerror="this.parentElement.classList.add('image-placeholder')">
+          <span class="placeholder-copy">YOUR<br>ARTWORK</span>
+          <span class="artwork-pin" aria-hidden="true">✦</span>
+        </figure>
+
+        <article class="paper paper-archive torn-paper">
+          <p class="section-index">04. LITTLE ARCHIVE</p>
+          <h2>Things I love.</h2>
+          <p class="body-copy">Una galería de mis referencias, favoritos y pequeñas obsesiones.</p>
+          <div class="archive-tags" aria-label="Categorías del archivo">
+            <span>Música</span><span>Libros</span><span>Películas</span>
+            <span>Estética</span><span>Personajes</span><span>Más +</span>
+          </div>
+          <div class="mini-archive" aria-hidden="true">
+            <span class="mini-camera">▣</span><span class="mini-record">◉</span><span class="mini-flower">✿</span>
+          </div>
+        </article>
+      </section>
+
+      <section class="contact-strip paper torn-paper" aria-labelledby="contact-title">
+        <div>
+          <p class="section-index">05. LET'S CONNECT</p>
+          <h2 id="contact-title">¿Hablamos?</h2>
+          <p class="body-copy">Estoy abierta a nuevos proyectos, ideas y charlas de cualquier tipo.</p>
+        </div>
+        <div class="social-links">
+          <a href="https://www.linkedin.com/in/missionapolo18/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+          <a href="https://github.com/MissionApolo18" target="_blank" rel="noopener noreferrer" aria-label="GitHub">⌘</a>
+          <a href="mailto:atenealarios119@gmail.com" aria-label="Correo">✉</a>
+          <a href="https://www.instagram.com/mission_apolo18/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">◎</a>
+        </div>
+        <span class="hand-note thanks-note">Thanks for<br>stopping by ♡</span>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="footer-brand" href="index.html">✳ &nbsp; MISSION APOLO<sup>®</sup></a>
+      <p>Diseñado con pasión. ♡ &nbsp; Hecho con datos, arte y un poco de caos.</p>
+      <span>© <span id="year"></span> Mission Apolo</span>
+    </footer>
+  </div>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>

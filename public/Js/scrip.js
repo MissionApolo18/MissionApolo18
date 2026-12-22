@@ -1,38 +1,56 @@
-document.querySelectorAll('.card').forEach(card => {
-    card.addEventListener('click', () => {
-        // Cierra cualquier otra tarjeta abierta
-        document.querySelectorAll('.card').forEach(c => c.classList.remove('open'));
-        // Alterna la clase 'open' en la tarjeta actual
-        card.classList.toggle('open');
-    });
+// =========================================
+// MOBILE NAVIGATION
+// =========================================
+
+const menuToggle = document.querySelector(".menu-toggle");
+const navMenu = document.querySelector(".nav-menu");
+const navLinks = document.querySelectorAll(".nav-menu a");
+
+function closeMenu() {
+    navMenu.classList.remove("is-open");
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.setAttribute("aria-label", "Abrir menú");
+}
+
+menuToggle.addEventListener("click", () => {
+    const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+
+    navMenu.classList.toggle("is-open", !isOpen);
+
+    menuToggle.setAttribute("aria-expanded", String(!isOpen));
+    menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Abrir menú" : "Cerrar menú"
+    );
 });
 
-const track = document.querySelector('.carousel-track');
-const cards = Array.from(track.children);
-const prevButton = document.querySelector('.prev-btn');
-const nextButton = document.querySelector('.next-btn');
+// Cerrar menú al seleccionar una sección
+navLinks.forEach(link => {
+    link.addEventListener("click", closeMenu);
+});
 
-let currentIndex = 0;
-
-function updateCarousel(position) {
-    track.style.transform = `translateX(${position}px)`;
-}
-
-function moveToCard(index) {
-    const cardWidth = cards[0].getBoundingClientRect().width;
-    const position = -cardWidth * index;
-    updateCarousel(position);
-    currentIndex = index;
-}
-
-nextButton.addEventListener('click', () => {
-    if (currentIndex < cards.length - 1) {
-        moveToCard(currentIndex + 1);
+// Cerrar menú al presionar Escape
+document.addEventListener("keydown", event => {
+    if (event.key === "Escape") {
+        closeMenu();
+        menuToggle.focus();
     }
 });
 
-prevButton.addEventListener('click', () => {
-    if (currentIndex > 0) {
-        moveToCard(currentIndex - 1);
+// Cerrar menú al regresar a escritorio
+window.addEventListener("resize", () => {
+    if (window.innerWidth > 700) {
+        closeMenu();
     }
 });
+
+
+// =========================================
+// AUTOMATIC FOOTER YEAR
+// =========================================
+
+const currentYear = document.querySelector("#current-year");
+
+if (currentYear) {
+    currentYear.textContent = new Date().getFullYear();
+}
